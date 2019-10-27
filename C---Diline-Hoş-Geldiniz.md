@@ -1,0 +1,1 @@
+Bu sayfada C++ dilinin C dilinden farkına değinilecektir.
